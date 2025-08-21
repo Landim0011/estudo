@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Estudos - Site de Provas</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Bem-vindo ao Site de Estudos</h1>
+
+    <div id="tema-toggle">
+        <button onclick="toggleTheme()">Alternar Tema</button>
+    </div>
+
+    <div id="materias-container">
+        <h2>Escolha uma matéria</h2>
+        <div id="materias-list"></div>
+        <button id="add-materia-btn">Adicionar Matéria</button>
+    </div>
+
+    <div id="questoes-container" class="hidden">
+        <h2 id="materia-title"></h2>
+        <div id="questoes-list"></div>
+        <button id="add-questao-btn">Adicionar Questão</button>
+        <button id="voltar-materias-btn">Voltar</button>
+        <button id="modo-treino-btn">Modo Treino</button>
+        <button id="modo-prova-btn">Modo Prova</button>
+    </div>
+
+    <div id="editor-secret" title="Editor Admin"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
